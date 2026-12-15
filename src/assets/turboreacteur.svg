@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+  xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+  viewBox="0 0 920 390" role="img" aria-labelledby="engine-title engine-desc">
+  <title id="engine-title">Coupe d’un turboréacteur</title>
+  <desc id="engine-desc">De gauche à droite, l’entrée d’air, le compresseur, la chambre de combustion, la turbine et la tuyère. Le flux traverse le moteur de gauche à droite.</desc>
+  <defs>
+    <linearGradient id="engine-metal" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#f8fbfd"/>
+      <stop offset=".45" stop-color="#c8d3de"/>
+      <stop offset="1" stop-color="#8d9fb2"/>
+    </linearGradient>
+    <linearGradient id="engine-air" x2="1" y2="0">
+      <stop stop-color="#eaf5ff"/>
+      <stop offset=".42" stop-color="#dbeaf8"/>
+      <stop offset=".56" stop-color="#f9dfbb"/>
+      <stop offset="1" stop-color="#f3c1a0"/>
+    </linearGradient>
+    <linearGradient id="engine-flame" x2="1" y2="0">
+      <stop stop-color="#f1af49" stop-opacity=".05"/>
+      <stop offset=".48" stop-color="#ee8a36" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#f6ae51" stop-opacity=".12"/>
+    </linearGradient>
+    <linearGradient id="engine-shaft" x2="0" y2="1">
+      <stop stop-color="#8396a8"/>
+      <stop offset=".5" stop-color="#52697f"/>
+      <stop offset="1" stop-color="#2b4054"/>
+    </linearGradient>
+    <g id="engine-compressor-pair" stroke="#233e59" stroke-width="1.4" stroke-linejoin="round">
+      <path d="M0 0h12L1 65h-8z" fill="#496a88"/>
+      <path d="M14 4h9l-1 60h-10z" fill="url(#engine-metal)"/>
+      <path d="m5 3-9 58" stroke="#92b1cb"/>
+    </g>
+    <g id="engine-turbine-pair" stroke="#5c3c38" stroke-width="1.5" stroke-linejoin="round">
+      <path d="M3 2h12l13 67H16z" fill="#916b60"/>
+      <path d="M22 5h9l15 64H34z" fill="url(#engine-metal)"/>
+      <path d="m8 6 12 60" stroke="#e0aa86"/>
+    </g>
+    <linearGradient id="engine-exhaust-plume" gradientUnits="userSpaceOnUse" x1="817" x2="916" y1="200" y2="200">
+      <stop stop-color="#ed922f" stop-opacity=".28"/>
+      <stop offset=".52" stop-color="#f5a74d" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#f9ca7a" stop-opacity="0"/>
+    </linearGradient>
+    <path id="engine-exhaust-outer" d="M646 164q63-8 101 8t73 15c27 0 57-6 83-21"/>
+    <path id="engine-exhaust-core" d="M829 200h79"/>
+    <path id="engine-intake-stream-1" d="M22 155h106q36 0 57 3t41 6"/>
+    <path id="engine-intake-stream-2" d="M247 165q75 5 137-2"/>
+    <path id="engine-intake-stream-3" d="M27 178h70"/>
+    <marker id="engine-arrow-cold" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <path d="m1 1 4 2-4 2" fill="none" stroke="#2a78c7" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <linearGradient id="engine-heating-flow" gradientUnits="userSpaceOnUse" x1="382" x2="469" y1="162" y2="162">
+      <stop stop-color="#2a78c7"/>
+      <stop offset=".5" stop-color="#b18152"/>
+      <stop offset="1" stop-color="#ce6326"/>
+    </linearGradient>
+    <marker id="engine-arrow-hot" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <path d="m1 1 4 2-4 2" fill="none" stroke="#ce6326" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <g id="engine-structure" inkscape:groupmode="layer" inkscape:label="Structure" pointer-events="none">
+    <path d="M26 200h868" stroke="#9daebe" stroke-dasharray="6 6"/>
+    <path d="M75 126q29-23 81-20l77 12 123 13 65-17h102l42 22h79l61-13 110 42v70l-110 42-61-13h-79l-42 22H421l-65-17-123 13-77 12q-52 3-81-20z"
+      fill="url(#engine-air)" stroke="#627a91" stroke-width="1.6"/>
+    <path d="M105 200q25-21 78-23l118 2 55 8h217l75-7q40 0 79 20-39 20-79 20l-75-7H356l-55 8-118 2q-53-2-78-23z"
+      fill="url(#engine-shaft)" stroke="#354c63" stroke-width="2"/>
+    <path d="M112 197q40-12 73-12h115l53 10h221l70-7q35 0 71 11H112z" fill="#a8b8c7" opacity=".7"/>
+    <path d="M115 203h597" stroke="#1e384f" stroke-width="1.2" opacity=".55"/>
+    <path d="M60 310h771M60 304v12m771-12v12" fill="none" stroke="#98aabd" stroke-width="1"/>
+  </g>
+
+  <g id="admission" class="engine-stage" inkscape:groupmode="layer" inkscape:label="1 · Entrée d’air">
+    <title>Entrée d’air</title>
+    <rect class="stage-focus" x="66" y="83" width="140" height="234" rx="12" fill="#2e78dc" fill-opacity=".07" stroke="#2e78dc" stroke-dasharray="5 4" opacity="0"/>
+    <rect x="67" y="88" width="138" height="224" fill="transparent"/>
+    <g id="engine-inlet-top" stroke="#425b74" stroke-width="1.7" stroke-linejoin="round">
+      <path d="M75 126q17-27 64-32 29-3 72 13l-5 21q-41-15-70-11-34 4-55 21z" fill="url(#engine-metal)"/>
+      <path d="M83 122q30-24 75-21 23 1 50 12" fill="none" stroke="#fff" opacity=".85"/>
+      <path d="M91 130q32-16 68-13l47 11" fill="none" stroke="#7190a9"/>
+      <path d="m95 106 5 12m23-21 3 13m23-16v13m28-10-3 12" fill="none" stroke="#8ca1b4"/>
+    </g>
+    <use xlink:href="#engine-inlet-top" transform="translate(0 400) scale(1 -1)"/>
+    <path d="M136 80v22" stroke="#8096ac" stroke-dasharray="3 3"/>
+    <circle class="stage-badge" cx="136" cy="67" r="14" fill="#fff" stroke="#9eb1c3"/>
+    <text class="stage-index" x="136" y="72" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#415a72">1</text>
+  </g>
+
+  <g id="compresseur" class="engine-stage" inkscape:groupmode="layer" inkscape:label="2 · Compresseur">
+    <title>Compresseur</title>
+    <rect class="stage-focus" x="204" y="83" width="174" height="234" rx="12" fill="#2e78dc" fill-opacity=".07" stroke="#2e78dc" stroke-dasharray="5 4" opacity="0"/>
+    <rect x="205" y="88" width="172" height="224" fill="transparent"/>
+    <g id="engine-compressor-top" stroke="#425b74" stroke-width="1.7" stroke-linejoin="round">
+      <path d="M205 106 255 112l120 14-5 16-120-10-45-4z" fill="url(#engine-metal)"/>
+      <path d="m217 114 145 16" fill="none" stroke="#f1f6fa"/>
+      <use xlink:href="#engine-compressor-pair" transform="translate(220 128) scale(1 0.82)"/>
+      <use xlink:href="#engine-compressor-pair" transform="translate(250 132) scale(1.04 0.75)"/>
+      <use xlink:href="#engine-compressor-pair" transform="translate(282 134) scale(1 0.72)"/>
+      <use xlink:href="#engine-compressor-pair" transform="translate(314 138) scale(.94 .70)"/>
+      <use xlink:href="#engine-compressor-pair" transform="translate(344 141) scale(.91 .70)"/>
+    </g>
+    <use xlink:href="#engine-compressor-top" transform="translate(0 400) scale(1 -1)"/>
+    <path d="M287 80v28" stroke="#8096ac" stroke-dasharray="3 3"/>
+    <circle class="stage-badge" cx="287" cy="67" r="14" fill="#fff" stroke="#9eb1c3"/>
+    <text class="stage-index" x="287" y="72" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#415a72">2</text>
+  </g>
+
+  <g id="combustion" class="engine-stage" inkscape:groupmode="layer" inkscape:label="3 · Combustion">
+    <title>Chambre de combustion</title>
+    <rect class="stage-focus" x="377" y="83" width="176" height="234" rx="12" fill="#2e78dc" fill-opacity=".07" stroke="#2e78dc" stroke-dasharray="5 4" opacity="0"/>
+    <rect x="378" y="88" width="174" height="224" fill="transparent"/>
+    <g id="engine-combustion-top" stroke="#425b74" stroke-width="1.7" stroke-linejoin="round">
+      <path d="M374 126q27-29 60-29h62q30 0 59 32l-8 14q-29-24-54-24h-58q-32 0-63 23z" fill="url(#engine-metal)"/>
+      <path d="M414 129q18-5 36-5h40l47 23-7 5-40-16-56 5-20 13-17-2z" fill="#b89b82" stroke="#745951"/>
+      <path d="M400 172q22-19 55-23 15-2 30 3 27 8 50 5-13 19-52 22-45-1-83-7z" fill="url(#engine-flame)" stroke="none"/>
+      <path d="m402 142 13-14 12 4-9 13-11 3z" fill="#718ba2"/>
+      <path d="M414 161q28-13 48-8-5 4-7 8 20-9 41 1-18 0-31 9-13 6-44-4z" fill="#f08d3e" stroke="none" opacity=".82"/>
+      <path d="M423 164q16-7 33-4l-5 4 21 1q-19 9-49-1z" fill="#ffe4a2" stroke="none"/>
+      <path d="m440 129 3 8m11-9 2 8m12-9 1 8m13-8v8m13-7-2 8m14-3-3 7" stroke="#f7debd" stroke-width="1.6"/>
+    </g>
+    <use xlink:href="#engine-combustion-top" transform="translate(0 400) scale(1 -1)"/>
+    <path d="M465 80v17" stroke="#8096ac" stroke-dasharray="3 3"/>
+    <circle class="stage-badge" cx="465" cy="67" r="14" fill="#fff" stroke="#9eb1c3"/>
+    <text class="stage-index" x="465" y="72" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#415a72">3</text>
+  </g>
+
+  <g id="turbine" class="engine-stage" inkscape:groupmode="layer" inkscape:label="4 · Turbine">
+    <title>Turbine</title>
+    <rect class="stage-focus" x="552" y="83" width="111" height="234" rx="12" fill="#2e78dc" fill-opacity=".07" stroke="#2e78dc" stroke-dasharray="5 4" opacity="0"/>
+    <rect x="553" y="88" width="109" height="224" fill="transparent"/>
+    <g id="engine-turbine-top" stroke="#425b74" stroke-width="1.7" stroke-linejoin="round">
+      <path d="m553 122 51 2 58 3-4 19-53-1-57-2z" fill="url(#engine-metal)"/>
+      <path d="m558 129 95 4" fill="none" stroke="#f1f6fa"/>
+      <use xlink:href="#engine-turbine-pair" transform="translate(557 141) scale(.91 .64)"/>
+      <use xlink:href="#engine-turbine-pair" transform="translate(596 142) scale(.96 .61)"/>
+      <use xlink:href="#engine-turbine-pair" transform="translate(635 145) scale(.67 .55)"/>
+    </g>
+    <use xlink:href="#engine-turbine-top" transform="translate(0 400) scale(1 -1)"/>
+    <path d="M607 80v38" stroke="#8096ac" stroke-dasharray="3 3"/>
+    <circle class="stage-badge" cx="607" cy="67" r="14" fill="#fff" stroke="#9eb1c3"/>
+    <text class="stage-index" x="607" y="72" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#415a72">4</text>
+  </g>
+
+  <g id="tuyere" class="engine-stage" inkscape:groupmode="layer" inkscape:label="5 · Tuyère">
+    <title>Tuyère</title>
+    <rect class="stage-focus" x="663" y="83" width="158" height="234" rx="12" fill="#2e78dc" fill-opacity=".07" stroke="#2e78dc" stroke-dasharray="5 4" opacity="0"/>
+    <rect x="664" y="88" width="156" height="224" fill="transparent"/>
+    <g id="engine-nozzle-top" stroke="#425b74" stroke-width="1.7" stroke-linejoin="round">
+      <path d="m660 126 44-9 115 43v18L703 143l-45 3z" fill="url(#engine-metal)"/>
+      <path d="m669 131 35-7 108 40" fill="none" stroke="#fff" opacity=".8"/>
+      <path d="m704 124 2 14m25-4-2 10m27 0-3 8m28 2-3 6m29 4-2 6" fill="none" stroke="#748aa0"/>
+      <path d="m741 172 77 17-1 5-81-15z" fill="#687f93" stroke="#475c70"/>
+    </g>
+    <use xlink:href="#engine-nozzle-top" transform="translate(0 400) scale(1 -1)"/>
+    <path d="M739 80v50" stroke="#8096ac" stroke-dasharray="3 3"/>
+    <circle class="stage-badge" cx="739" cy="67" r="14" fill="#fff" stroke="#9eb1c3"/>
+    <text class="stage-index" x="739" y="72" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#415a72">5</text>
+  </g>
+
+  <g id="airflow" inkscape:groupmode="layer" inkscape:label="Flux d’air" fill="none" stroke-linecap="round" pointer-events="none">
+    <path d="M817 181q43 2 99-24v86q-56-26-99-24z" fill="url(#engine-exhaust-plume)"/>
+    <g id="engine-flow-top">
+      <g stroke="#2a78c7" stroke-width="2" opacity=".88">
+        <use xlink:href="#engine-intake-stream-1" stroke="#80add8" stroke-width="1.7" marker-end="url(#engine-arrow-cold)"/>
+        <use xlink:href="#engine-intake-stream-1" class="engine-intake-streak" stroke="#216bb7" stroke-width="2.5" stroke-dasharray="10 26"/>
+        <use xlink:href="#engine-intake-stream-2" stroke="#80add8" stroke-width="1.7" marker-end="url(#engine-arrow-cold)"/>
+        <use xlink:href="#engine-intake-stream-2" class="engine-intake-streak" stroke="#216bb7" stroke-width="2.5" stroke-dasharray="10 26"/>
+        <use xlink:href="#engine-intake-stream-3" stroke="#80add8" stroke-width="1.7" marker-end="url(#engine-arrow-cold)"/>
+        <use xlink:href="#engine-intake-stream-3" class="engine-intake-streak" stroke="#216bb7" stroke-width="2.5" stroke-dasharray="10 26"/>
+      </g>
+      <path d="M382 163q28-2 54-5t33 9" stroke="url(#engine-heating-flow)" stroke-width="2" opacity=".85"/>
+      <g stroke="#ce6326" stroke-width="2" opacity=".9">
+        <path d="M466 168q66 5 109-1h51" marker-end="url(#engine-arrow-hot)"/>
+        <use xlink:href="#engine-exhaust-outer" stroke-opacity=".48" marker-end="url(#engine-arrow-hot)"/>
+        <use xlink:href="#engine-exhaust-outer" class="engine-exhaust-streak" stroke="#ba481b" stroke-width="2.8" stroke-dasharray="11 25"/>
+        <use xlink:href="#engine-exhaust-outer" class="engine-exhaust-streak engine-exhaust-streak-warm" stroke="#ed9b24" stroke-width="2.8" stroke-dasharray="11 25" stroke-dashoffset="-18"/>
+      </g>
+    </g>
+    <use xlink:href="#engine-flow-top" transform="translate(0 400) scale(1 -1)"/>
+    <use xlink:href="#engine-exhaust-core" stroke="#ce6326" stroke-opacity=".48" stroke-width="2" marker-end="url(#engine-arrow-hot)"/>
+    <use xlink:href="#engine-exhaust-core" class="engine-exhaust-streak engine-exhaust-streak-core" stroke="#c75021" stroke-width="3" stroke-dasharray="11 25"/>
+    <use xlink:href="#engine-exhaust-core" class="engine-exhaust-streak engine-exhaust-streak-core engine-exhaust-streak-warm" stroke="#ed9b24" stroke-width="3" stroke-dasharray="11 25" stroke-dashoffset="-18"/>
+  </g>
+</svg>
