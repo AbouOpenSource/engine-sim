@@ -1,4 +1,4 @@
-import { StrictMode, useRef, useState, type MouseEvent } from 'react'
+import { StrictMode, useEffect, useRef, useState, type MouseEvent } from 'react'
 import { createRoot } from 'react-dom/client'
 import turbojetSource from './assets/turboreacteur.svg?raw'
 import turbojetUrl from './assets/turboreacteur.svg?url'
@@ -15,6 +15,7 @@ import { defaultProfile, limitDesign, limitFlight, type DesignFile, type InputLi
 import { FilesPanel, LimitsPanel, SizePanel } from './project-panels'
 import { RotorMosaic } from './RotorMosaic'
 import './styles.css'
+import { EngineLesson, Exercise } from './EngineLesson'
 
 const panels = [
   ['components', 'Réglages moteur'],
@@ -122,6 +123,15 @@ function App() {
   const referenceLabel = testing ? 'Conception' : 'Référence'
   const currentLabel = testing ? 'Essai' : 'Réglage actuel'
 
+  useEffect(() => {
+    if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView()
+  }, [])
+
+  function startExercise(type: EngineType) {
+    selectEngine(type)
+    setPanel(type === 'ramjet' || type === 'afterburner' ? 'flight' : 'components')
+  }
+
   function rememberReference() {
     if (!Number.isFinite(current.exitVelocityFps)) return
     setDesignReferences(previous => previous[engineType] ? previous : { ...previous, [engineType]: current })
@@ -214,14 +224,21 @@ function App() {
       <main className="page-width" id="haut">
         <div className="page-heading">
           <div>
-            <small>Projet interactif · {engineNames[engineType]}</small>
+            <small>Cours 04 · Propulsion aéronautique</small>
             <h1>Engine<em>Sim</em></h1>
-            <p>{testing ? 'Modifie les conditions de vol pour tester la conception.' : 'Clique sur une pièce du schéma pour ouvrir ses réglages.'}</p>
+            <p>Comment fonctionnent les moteurs à réaction ? Découvre quatre architectures, puis expérimente avec le <a href="#simulateur">simulateur</a>.</p>
           </div>
           <RotorMosaic words={stages.map(item => item.name).join(' / ')} />
         </div>
 
-        <div className="simulation-toolbar" id="simulateur">
+        <EngineLesson diagrams={diagrams} onTry={startExercise} />
+
+        <div className="lab-title" id="simulateur">
+          <h2>Simulateur · {engineNames[engineType]}</h2>
+          <a href={'#' + engineType}>Relire le chapitre ↑</a>
+        </div>
+        <Exercise type={engineType} />
+        <div className="simulation-toolbar">
           <div className="segmented-control" role="group" aria-label="Mode de simulation">
             <button type="button" aria-pressed={!testing} onClick={() => selectMode('design')}>Conception</button>
             <button type="button" aria-pressed={testing} onClick={() => selectMode('test')}>Essai en soufflerie</button>
