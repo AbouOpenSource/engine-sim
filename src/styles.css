@@ -6,6 +6,8 @@
   --border: #d9e2ec;
   --accent: #1764c2;
   --muted: #52667b;
+  --header-height: 69px;
+  scroll-padding-block-start: calc(var(--header-height) + 12px);
 }
 
 * { box-sizing: border-box; }
@@ -25,6 +27,9 @@ a { color: inherit; }
 }
 
 .app-header {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 10;
   background: #142437;
   color: #fff;
   border-bottom: 1px solid #0c1827;
@@ -35,7 +40,7 @@ a { color: inherit; }
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  min-height: 69px;
+  min-height: var(--header-height);
 }
 
 .brand {
@@ -200,15 +205,16 @@ a { color: inherit; }
 
 .engine-stage { cursor: pointer; }
 .stage-index { pointer-events: none; }
-.engine-stage:hover .stage-focus { opacity: .62; }
+.stage-badge:hover ~ .stage-tooltip { visibility: visible; }
+.engine-stage:hover .stage-geometry { filter: drop-shadow(0 0 2px #6ca0db); }
 
-[data-stage="admission"] #admission .stage-focus,
-[data-stage="soufflante"] #soufflante .stage-focus,
-[data-stage="postcombustion"] #postcombustion .stage-focus,
-[data-stage="compresseur"] #compresseur .stage-focus,
-[data-stage="combustion"] #combustion .stage-focus,
-[data-stage="turbine"] #turbine .stage-focus,
-[data-stage="tuyere"] #tuyere .stage-focus { opacity: 1; stroke-width: 1.5; }
+[data-stage="admission"] #admission .stage-geometry,
+[data-stage="soufflante"] #soufflante .stage-geometry,
+[data-stage="postcombustion"] #postcombustion .stage-geometry,
+[data-stage="compresseur"] #compresseur .stage-geometry,
+[data-stage="combustion"] #combustion .stage-geometry,
+[data-stage="turbine"] #turbine .stage-geometry,
+[data-stage="tuyere"] #tuyere .stage-geometry { filter: drop-shadow(0 0 1px #206ac6) drop-shadow(0 0 2px #518fd3); }
 
 [data-stage="admission"] #admission .stage-badge,
 [data-stage="soufflante"] #soufflante .stage-badge,
@@ -355,6 +361,7 @@ button[aria-pressed="true"] .stage-number, .details .stage-number {
   .stage-nav button { flex-direction: column; gap: 3px; padding: 5px 3px; }
 }
 
+
 @media (max-width: 800px) {
   .page-width { width: calc(100% - 32px); }
   .simulation-layout, .simulation-layout[data-settings="true"] {
@@ -369,7 +376,7 @@ button[aria-pressed="true"] .stage-number, .details .stage-number {
 }
 
 @media (max-width: 440px) {
-  .header-content { min-height: 60px; }
+  :root { --header-height: 60px; }
   .brand { font-size: 1.01rem; gap: 5px; }
   .brand svg { width: 26px; }
   .download { gap: 5px; padding: 6px; font-size: .72rem; }
@@ -804,4 +811,8 @@ button[aria-pressed="true"] .stage-number, .details .stage-number {
 @media (max-width: 460px) {
   .engine-settings-heading .units-setting { flex-wrap: wrap; }
   .component-settings { grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); }
+}
+
+@media print {
+  .engine-stage .stage-geometry { filter: none; }
 }

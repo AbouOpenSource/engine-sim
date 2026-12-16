@@ -63,50 +63,75 @@
     <path d="M100 310h670M100 304v12m670-12v12" fill="none" stroke="#98aabd"/>
   </g>
   <g id="admission" class="engine-stage" inkscape:groupmode="layer" inkscape:label="1 · Entrée d’air">
-    <title>Entrée d’air</title>
-    <rect class="stage-focus" x="108" y="83" width="247" height="234" rx="12" fill="#2e78dc" fill-opacity=".07" stroke="#2e78dc" stroke-dasharray="5 4" opacity="0"/>
+    <title>Sortie du diffuseur · station 2</title>
     <rect x="108" y="88" width="247" height="224" fill="transparent"/>
     <path d="M225 80v31" stroke="#8096ac" stroke-dasharray="3 3"/>
     <circle class="stage-badge" cx="225" cy="67" r="14" fill="#fff" stroke="#9eb1c3"/>
     <text class="stage-index" x="225" y="72" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#415a72">1</text>
-    <g id="engine-inlet-top" stroke="#425b74" stroke-width="1.7" stroke-linejoin="round">
-      <path d="M126 130q40-38 117-28l111 18-4 23-110-20q-70-6-110 23z" fill="url(#engine-metal)"/>
-      <path d="M137 128q49-28 99-20l111 19" fill="none" stroke="#f8fbff"/>
+    <g class="stage-geometry">
+      <g id="engine-inlet-top" stroke="#425b74" stroke-width="1.7" stroke-linejoin="round">
+        <path d="M126 130q40-38 117-28l111 18-4 23-110-20q-70-6-110 23z" fill="url(#engine-metal)"/>
+        <path d="M137 128q49-28 99-20l111 19" fill="none" stroke="#f8fbff"/>
+      </g>
+      <use xlink:href="#engine-inlet-top" transform="translate(0 400) scale(1 -1)"/>
+      <path d="M111 200l104-36q16-5 32 0l66 36-66 36q-16 5-32 0z" fill="url(#engine-shaft)" stroke="#425b74" stroke-width="1.7"/>
+      <path d="M115 199l105-29q9-3 20-1l60 21" fill="none" stroke="#c3d1df"/>
     </g>
-    <use xlink:href="#engine-inlet-top" transform="translate(0 400) scale(1 -1)"/>
-    <path d="M111 200l104-36q16-5 32 0l66 36-66 36q-16 5-32 0z" fill="url(#engine-shaft)" stroke="#425b74" stroke-width="1.7"/>
-    <path d="M115 199l105-29q9-3 20-1l60 21" fill="none" stroke="#c3d1df"/>
+    <g class="stage-tooltip" visibility="hidden" pointer-events="none" aria-hidden="true">
+      <rect x="101" y="16" width="248" height="27" rx="6" fill="#142437"/>
+      <text x="225" y="34" fill="#fff" text-anchor="middle" font-family="sans-serif" font-size="14">Sortie du diffuseur · station 2</text>
+    </g>
   </g>
 
   <g id="combustion" class="engine-stage" inkscape:groupmode="layer" inkscape:label="2 · Combustion">
-    <title>Chambre de combustion</title>
-    <rect class="stage-focus" x="355" y="83" width="214" height="234" rx="12" fill="#2e78dc" fill-opacity=".07" stroke="#2e78dc" stroke-dasharray="5 4" opacity="0"/>
+    <title>Sortie de combustion · station 4</title>
     <rect x="355" y="88" width="214" height="224" fill="transparent"/>
     <path d="M467 80v20" stroke="#8096ac" stroke-dasharray="3 3"/>
     <circle class="stage-badge" cx="467" cy="67" r="14" fill="#fff" stroke="#9eb1c3"/>
     <text class="stage-index" x="467" y="72" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#415a72">2</text>
-    <g id="engine-ram-burner" stroke-width="1.7" stroke-linejoin="round">
-      <path d="M353 119l41-25h143l45 51-15 13-42-43H402l-52 28z" fill="url(#engine-metal)" stroke="#425b74"/>
-      <path d="M394 149l21 22 11-20-7-4-5 10-12-12z" fill="#896967" stroke="#594248"/>
-      <path d="M421 172q33-23 61-12l62 17q-59 13-94 1 22-1-29-6z" fill="#e78338"/>
-      <path d="M434 171q27-12 54-5l26 8q-25 3-50-3-15 4-30 0z" fill="#ffe19b"/>
+    <g class="stage-geometry">
+      <g id="engine-ram-burner" stroke-width="1.7" stroke-linejoin="round">
+        <path d="M353 119l41-25h143l45 51-15 13-42-43H402l-52 28z" fill="url(#engine-metal)" stroke="#425b74"/>
+        <path d="M394 149l21 22 11-20-7-4-5 10-12-12z" fill="#896967" stroke="#594248"/>
+        <path d="M421 172q33-23 61-12l62 17q-59 13-94 1 22-1-29-6z" fill="#e78338"/>
+        <path d="M434 171q27-12 54-5l26 8q-25 3-50-3-15 4-30 0z" fill="#ffe19b"/>
+      </g>
+      <use xlink:href="#engine-ram-burner" transform="translate(0 400) scale(1 -1)"/>
     </g>
-    <use xlink:href="#engine-ram-burner" transform="translate(0 400) scale(1 -1)"/>
+    <g class="stage-tooltip" visibility="hidden" pointer-events="none" aria-hidden="true">
+      <rect x="339" y="16" width="256" height="27" rx="6" fill="#142437"/>
+      <text x="467" y="34" fill="#fff" text-anchor="middle" font-family="sans-serif" font-size="14">Sortie de combustion · station 4</text>
+    </g>
   </g>
 
   <g id="tuyere" class="engine-stage" inkscape:groupmode="layer" inkscape:label="3 · Tuyère">
-    <title>Tuyère</title>
-    <rect class="stage-focus" x="569" y="83" width="203" height="234" rx="12" fill="#2e78dc" fill-opacity=".07" stroke="#2e78dc" stroke-dasharray="5 4" opacity="0"/>
+    <title>Sortie de la tuyère · station 8</title>
     <rect x="569" y="88" width="203" height="224" fill="transparent"/>
     <path d="M675 80v79" stroke="#8096ac" stroke-dasharray="3 3"/>
     <circle class="stage-badge" cx="675" cy="67" r="14" fill="#fff" stroke="#9eb1c3"/>
     <text class="stage-index" x="675" y="72" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#415a72">3</text>
-    <g id="engine-ram-nozzle" stroke="#425b74" stroke-width="1.7" stroke-linejoin="round">
-      <path d="M577 143l62 22 131-37v20l-132 37-64-18z" fill="url(#engine-metal)"/>
-      <path d="M585 150l54 22 126-36" fill="none" stroke="#f8fbff"/>
-      <path d="m650 166 2 9m30-19 3 10m29-22 2 11m31-20 2 9" fill="none" stroke="#8297ad"/>
+    <g class="stage-geometry">
+      <g id="engine-ram-nozzle" stroke="#425b74" stroke-width="1.7" stroke-linejoin="round">
+        <path d="M577 143l62 22 131-37v20l-132 37-64-18z" fill="url(#engine-metal)"/>
+        <path d="M585 150l54 22 126-36" fill="none" stroke="#f8fbff"/>
+        <path d="m650 166 2 9m30-19 3 10m29-22 2 11m31-20 2 9" fill="none" stroke="#8297ad"/>
+      </g>
+      <use xlink:href="#engine-ram-nozzle" transform="translate(0 400) scale(1 -1)"/>
     </g>
-    <use xlink:href="#engine-ram-nozzle" transform="translate(0 400) scale(1 -1)"/>
+    <g class="stage-tooltip" visibility="hidden" pointer-events="none" aria-hidden="true">
+      <rect x="551" y="16" width="248" height="27" rx="6" fill="#142437"/>
+      <text x="675" y="34" fill="#fff" text-anchor="middle" font-family="sans-serif" font-size="14">Sortie de la tuyère · station 8</text>
+    </g>
+  </g>
+
+  <g inkscape:groupmode="layer" inkscape:label="Diffuseur et col" pointer-events="none"
+    font-family="sans-serif" font-weight="600" font-size="13">
+    <path d="M302 250v78h-70" fill="none" stroke="#537d9e"/>
+    <circle cx="302" cy="250" r="2.5" fill="#3974a6"/>
+    <text x="232" y="346" fill="#285e8e">Diffuseur</text>
+    <path d="M638 215v113h43" fill="none" stroke="#a96243"/>
+    <circle cx="638" cy="215" r="2.5" fill="#b46136"/>
+    <text x="648" y="346" fill="#934623">Col de la tuyère</text>
   </g>
 
   <g id="airflow" inkscape:groupmode="layer" inkscape:label="Flux d’air" fill="none" stroke-linecap="round" pointer-events="none">

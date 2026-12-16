@@ -30,10 +30,10 @@
       <path d="M14 4h9l-1 60h-10z" fill="url(#engine-metal)"/>
       <path d="m5 3-9 58" stroke="#92b1cb"/>
     </g>
-    <g id="engine-turbine-pair" stroke="#5c3c38" stroke-width="1.5" stroke-linejoin="round">
-      <path d="M3 2h12l13 67H16z" fill="#916b60"/>
-      <path d="M22 5h9l15 64H34z" fill="url(#engine-metal)"/>
-      <path d="m8 6 12 60" stroke="#e0aa86"/>
+    <g id="engine-turbine-pair" stroke="#63423b" stroke-width="1.55" stroke-linejoin="round">
+      <path d="M2 2h12q5 27 21 56l-3 11H19Q4 36 2 2z" fill="#a67763"/>
+      <path d="M22 5h9q4 24 18 57l-3 7H35Q23 35 22 5z" fill="#c7a493"/>
+      <path d="M8 6q4 31 20 56" fill="none" stroke="#efbea2"/>
     </g>
     <linearGradient id="engine-exhaust-plume" gradientUnits="userSpaceOnUse" x1="817" x2="916" y1="200" y2="200">
       <stop stop-color="#ed922f" stop-opacity=".28"/>
@@ -42,8 +42,8 @@
     </linearGradient>
     <path id="engine-exhaust-outer" d="M646 164q63-8 101 8t73 15c27 0 57-6 83-21"/>
     <path id="engine-exhaust-core" d="M829 200h79"/>
-    <path id="engine-intake-stream-1" d="M107 118q34-23 80-24l139 3q56 0 104-21"/>
-    <path id="engine-intake-stream-2" d="M209 110h93q66 0 144-21"/>
+    <path id="engine-intake-stream-1" d="M30 149C72 149 100 143 124 122S163 88 192 88C278 88 347 96 405 87Q443 83 470 84H550"/>
+    <path id="engine-intake-stream-2" d="M209 100C260 103 315 109 368 102C402 98 433 90 470 89H529"/>
     <path id="engine-intake-stream-3" d="M22 155h106q36 0 57 3t41 6"/>
     <path id="engine-intake-stream-4" d="M247 165q75 5 137-2"/>
     <path id="engine-intake-stream-5" d="M27 178h70"/>
@@ -60,12 +60,17 @@
     </marker>
   </defs>
 
-  <g id="bypass-nacelle" pointer-events="none">
+  <g id="bypass-nacelle" inkscape:groupmode="layer" inkscape:label="Conduit secondaire" pointer-events="none">
     <g id="bypass-nacelle-upper">
-      <path d="M91 116q39-38 105-38l133 3q41 0 75-6l-4 23q-27 8-98 2H190q-57 3-89 28z"
-        fill="#dbeaf8" stroke="#7190a9" stroke-width="1.2"/>
-      <path d="M88 118q20-37 97-49 26-3 107 2l51 2q36 1 62-8l-1 11q-32 12-64 10l-150-1q-61 4-96 40z"
+      <path d="M93 122C118 88 153 76 190 77C285 77 381 78 470 78V93C430 93 407 102 374 108C318 118 260 116 205 110C159 105 120 115 93 132Z"
+        fill="#d8ecfa" stroke="#7195b3" stroke-width="1.4"/>
+      <path d="M86 122C108 85 147 65 184 65C274 64 381 67 470 68V79C382 79 285 78 190 78C150 77 117 92 94 130Z"
         fill="url(#engine-metal)" stroke="#425b74" stroke-width="1.7"/>
+      <path d="M96 117C120 88 152 72 185 71C271 70 379 73 464 74" fill="none" stroke="#f9fcff" stroke-width="1.3"/>
+      <path d="M201 106C263 113 317 115 374 104C406 98 432 90 470 91V101C433 101 409 111 372 116C315 127 263 123 202 117Z"
+        fill="url(#engine-metal)" stroke="#425b74" stroke-width="1.7"/>
+      <path d="M205 110C264 117 317 119 376 109C410 103 437 95 469 96" fill="none" stroke="#f6fbff"/>
+      <path d="M470 79V91" fill="none" stroke="#2c6796" stroke-width="1" stroke-dasharray="2 2"/>
     </g>
     <use xlink:href="#bypass-nacelle-upper" transform="translate(0 400) scale(1 -1)"/>
   </g>
@@ -73,7 +78,7 @@
   <g id="engine-structure" inkscape:groupmode="layer" inkscape:label="Structure" pointer-events="none">
     <path d="M26 200h868" stroke="#9daebe" stroke-dasharray="6 6"/>
     <path d="M75 126q29-23 81-20l77 12 123 13 65-17h102l42 22h79l61-13 110 42v70l-110 42-61-13h-79l-42 22H421l-65-17-123 13-77 12q-52 3-81-20z"
-      fill="url(#engine-air)" stroke="#627a91" stroke-width="1.6"/>
+      fill="url(#engine-air)"/>
     <path d="M105 200q25-21 78-23l118 2 55 8h217l75-7q40 0 79 20-39 20-79 20l-75-7H356l-55 8-118 2q-53-2-78-23z"
       fill="url(#engine-shaft)" stroke="#354c63" stroke-width="2"/>
     <path d="M112 197q40-12 73-12h115l53 10h221l70-7q35 0 71 11H112z" fill="#a8b8c7" opacity=".7"/>
@@ -82,105 +87,143 @@
   </g>
 
   <g id="admission" class="engine-stage" inkscape:groupmode="layer" inkscape:label="1 · Entrée d’air">
-    <title>Entrée d’air</title>
-    <rect class="stage-focus" x="66" y="83" width="140" height="234" rx="12" fill="#2e78dc" fill-opacity=".07" stroke="#2e78dc" stroke-dasharray="5 4" opacity="0"/>
+    <title>Sortie de l’entrée d’air · station 2</title>
     <rect x="67" y="88" width="138" height="224" fill="transparent"/>
-    <g id="engine-inlet-top" stroke="#425b74" stroke-width="1.7" stroke-linejoin="round">
-      <path d="M75 126q17-27 64-32 29-3 72 13l-5 21q-41-15-70-11-34 4-55 21z" fill="url(#engine-metal)"/>
-      <path d="M83 122q30-24 75-21 23 1 50 12" fill="none" stroke="#fff" opacity=".85"/>
-      <path d="M91 130q32-16 68-13l47 11" fill="none" stroke="#7190a9"/>
-      <path d="m95 106 5 12m23-21 3 13m23-16v13m28-10-3 12" fill="none" stroke="#8ca1b4"/>
+    <g class="stage-geometry">
+      <g id="engine-inlet-top" stroke="#425b74" stroke-width="1.7" stroke-linejoin="round">
+        <path d="M86 122C109 85 143 69 178 66L181 77C145 80 118 96 94 130Z" fill="url(#engine-metal)"/>
+        <path d="M92 119C117 88 147 75 175 72" fill="none" stroke="#f9fcff"/>
+      </g>
+      <use xlink:href="#engine-inlet-top" transform="translate(0 400) scale(1 -1)"/>
     </g>
-    <use xlink:href="#engine-inlet-top" transform="translate(0 400) scale(1 -1)"/>
-    <path d="M136 80v22" stroke="#8096ac" stroke-dasharray="3 3"/>
+    <path d="M136 80v19" stroke="#8096ac" stroke-dasharray="3 3"/>
     <circle class="stage-badge" cx="136" cy="67" r="14" fill="#fff" stroke="#9eb1c3"/>
     <text class="stage-index" x="136" y="72" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#415a72">1</text>
+    <g class="stage-tooltip" visibility="hidden" pointer-events="none" aria-hidden="true">
+      <rect x="6" y="16" width="286" height="27" rx="6" fill="#142437"/>
+      <text x="149" y="34" fill="#fff" text-anchor="middle" font-family="sans-serif" font-size="14">Sortie de l’entrée d’air · station 2</text>
+    </g>
   </g>
 
   <g id="soufflante" class="engine-stage" inkscape:groupmode="layer" inkscape:label="2 · Soufflante">
-    <title>Soufflante</title>
-    <rect class="stage-focus" x="172" y="83" width="36" height="234" rx="12" fill="#2e78dc" fill-opacity=".07" stroke="#2e78dc" stroke-dasharray="5 4" opacity="0"/>
+    <title>Sortie de la soufflante · station 13</title>
     <rect x="172" y="88" width="36" height="224" fill="transparent"/>
     <path d="M205 80v12" stroke="#8096ac" stroke-dasharray="3 3"/>
     <circle class="stage-badge" cx="205" cy="67" r="14" fill="#fff" stroke="#9eb1c3"/>
     <text class="stage-index" x="205" y="72" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#415a72">2</text>
-    <g id="engine-fan-blades" stroke="#274763" stroke-width="1.7" stroke-linejoin="round">
-      <path d="m185 87 14 1-4 26-9 67h-12l4-64z" fill="#4e7494"/>
-      <path d="m196 102 12 3-5 74h-9z" fill="url(#engine-metal)"/>
-      <path d="m190 92-10 80" fill="none" stroke="#a7c8df"/>
+    <g class="stage-geometry">
+      <g id="engine-fan-blades" stroke="#274763" stroke-width="1.7" stroke-linejoin="round">
+        <path d="m186 79 13 1-4 33-9 68h-12l4-64z" fill="#4e7494"/>
+        <path d="m196 102 12 3-5 74h-9z" fill="url(#engine-metal)"/>
+        <path d="m191 84-11 88" fill="none" stroke="#a7c8df"/>
+      </g>
+      <use xlink:href="#engine-fan-blades" transform="translate(0 400) scale(1 -1)"/>
     </g>
-    <use xlink:href="#engine-fan-blades" transform="translate(0 400) scale(1 -1)"/>
+    <g class="stage-tooltip" visibility="hidden" pointer-events="none" aria-hidden="true">
+      <rect x="62" y="16" width="286" height="27" rx="6" fill="#142437"/>
+      <text x="205" y="34" fill="#fff" text-anchor="middle" font-family="sans-serif" font-size="14">Sortie de la soufflante · station 13</text>
+    </g>
   </g>
 
-  <g id="compresseur" class="engine-stage" inkscape:groupmode="layer" inkscape:label="2 · Compresseur">
-    <title>Compresseur</title>
-    <rect class="stage-focus" x="204" y="83" width="174" height="234" rx="12" fill="#2e78dc" fill-opacity=".07" stroke="#2e78dc" stroke-dasharray="5 4" opacity="0"/>
+  <g id="compresseur" class="engine-stage" inkscape:groupmode="layer" inkscape:label="3 · Compresseur">
+    <title>Sortie du compresseur · station 3</title>
     <rect x="205" y="88" width="172" height="224" fill="transparent"/>
-    <g id="engine-compressor-top" stroke="#425b74" stroke-width="1.7" stroke-linejoin="round">
-      <path d="M205 106 255 112l120 14-5 16-120-10-45-4z" fill="url(#engine-metal)"/>
-      <path d="m217 114 145 16" fill="none" stroke="#f1f6fa"/>
-      <use xlink:href="#engine-compressor-pair" transform="translate(220 128) scale(1 0.82)"/>
-      <use xlink:href="#engine-compressor-pair" transform="translate(250 132) scale(1.04 0.75)"/>
-      <use xlink:href="#engine-compressor-pair" transform="translate(282 134) scale(1 0.72)"/>
-      <use xlink:href="#engine-compressor-pair" transform="translate(314 138) scale(.94 .70)"/>
-      <use xlink:href="#engine-compressor-pair" transform="translate(344 141) scale(.91 .70)"/>
+    <g class="stage-geometry">
+      <g id="engine-compressor-top" stroke="#425b74" stroke-width="1.7" stroke-linejoin="round">
+        <path d="M205 106 255 112l120 14-5 16-120-10-45-4z" fill="url(#engine-metal)"/>
+        <path d="m217 114 145 16" fill="none" stroke="#f1f6fa"/>
+        <use xlink:href="#engine-compressor-pair" transform="translate(220 128) scale(1 0.82)"/>
+        <use xlink:href="#engine-compressor-pair" transform="translate(250 132) scale(1.04 0.75)"/>
+        <use xlink:href="#engine-compressor-pair" transform="translate(282 134) scale(1 0.72)"/>
+        <use xlink:href="#engine-compressor-pair" transform="translate(314 138) scale(.94 .70)"/>
+        <use xlink:href="#engine-compressor-pair" transform="translate(344 141) scale(.91 .70)"/>
+      </g>
+      <use xlink:href="#engine-compressor-top" transform="translate(0 400) scale(1 -1)"/>
     </g>
-    <use xlink:href="#engine-compressor-top" transform="translate(0 400) scale(1 -1)"/>
     <path d="M287 80v28" stroke="#8096ac" stroke-dasharray="3 3"/>
     <circle class="stage-badge" cx="287" cy="67" r="14" fill="#fff" stroke="#9eb1c3"/>
     <text class="stage-index" x="287" y="72" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#415a72">3</text>
+    <g class="stage-tooltip" visibility="hidden" pointer-events="none" aria-hidden="true">
+      <rect x="156" y="16" width="263" height="27" rx="6" fill="#142437"/>
+      <text x="287.5" y="34" fill="#fff" text-anchor="middle" font-family="sans-serif" font-size="14">Sortie du compresseur · station 3</text>
+    </g>
   </g>
 
-  <g id="combustion" class="engine-stage" inkscape:groupmode="layer" inkscape:label="3 · Combustion">
-    <title>Chambre de combustion</title>
-    <rect class="stage-focus" x="377" y="83" width="176" height="234" rx="12" fill="#2e78dc" fill-opacity=".07" stroke="#2e78dc" stroke-dasharray="5 4" opacity="0"/>
+  <g id="combustion" class="engine-stage" inkscape:groupmode="layer" inkscape:label="4 · Combustion">
+    <title>Sortie de combustion · station 4</title>
     <rect x="378" y="88" width="174" height="224" fill="transparent"/>
-    <g id="engine-combustion-top" stroke="#425b74" stroke-width="1.7" stroke-linejoin="round">
-      <path d="M374 126q27-29 60-29h62q30 0 59 32l-8 14q-29-24-54-24h-58q-32 0-63 23z" fill="url(#engine-metal)"/>
-      <path d="M414 129q18-5 36-5h40l47 23-7 5-40-16-56 5-20 13-17-2z" fill="#b89b82" stroke="#745951"/>
-      <path d="M400 172q22-19 55-23 15-2 30 3 27 8 50 5-13 19-52 22-45-1-83-7z" fill="url(#engine-flame)" stroke="none"/>
-      <path d="m402 142 13-14 12 4-9 13-11 3z" fill="#718ba2"/>
-      <path d="M414 161q28-13 48-8-5 4-7 8 20-9 41 1-18 0-31 9-13 6-44-4z" fill="#f08d3e" stroke="none" opacity=".82"/>
-      <path d="M423 164q16-7 33-4l-5 4 21 1q-19 9-49-1z" fill="#ffe4a2" stroke="none"/>
-      <path d="m440 129 3 8m11-9 2 8m12-9 1 8m13-8v8m13-7-2 8m14-3-3 7" stroke="#f7debd" stroke-width="1.6"/>
+    <g class="stage-geometry">
+      <g id="engine-combustion-top" stroke="#425b74" stroke-width="1.7" stroke-linejoin="round">
+        <path d="M374 126q27-29 60-29h62q30 0 59 32l-8 14q-29-24-54-24h-58q-32 0-63 23z" fill="url(#engine-metal)"/>
+        <path d="M414 129q18-5 36-5h40l47 23-7 5-40-16-56 5-20 13-17-2z" fill="#b89b82" stroke="#745951"/>
+        <path d="M400 172q22-19 55-23 15-2 30 3 27 8 50 5-13 19-52 22-45-1-83-7z" fill="url(#engine-flame)" stroke="none"/>
+        <path d="m402 142 13-14 12 4-9 13-11 3z" fill="#718ba2"/>
+        <path d="M414 161q28-13 48-8-5 4-7 8 20-9 41 1-18 0-31 9-13 6-44-4z" fill="#f08d3e" stroke="none" opacity=".82"/>
+        <path d="M423 164q16-7 33-4l-5 4 21 1q-19 9-49-1z" fill="#ffe4a2" stroke="none"/>
+        <path d="m440 129 3 8m11-9 2 8m12-9 1 8m13-8v8m13-7-2 8m14-3-3 7" stroke="#f7debd" stroke-width="1.6"/>
+      </g>
+      <use xlink:href="#engine-combustion-top" transform="translate(0 400) scale(1 -1)"/>
     </g>
-    <use xlink:href="#engine-combustion-top" transform="translate(0 400) scale(1 -1)"/>
     <path d="M465 80v17" stroke="#8096ac" stroke-dasharray="3 3"/>
     <circle class="stage-badge" cx="465" cy="67" r="14" fill="#fff" stroke="#9eb1c3"/>
     <text class="stage-index" x="465" y="72" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#415a72">4</text>
+    <g class="stage-tooltip" visibility="hidden" pointer-events="none" aria-hidden="true">
+      <rect x="337" y="16" width="256" height="27" rx="6" fill="#142437"/>
+      <text x="465" y="34" fill="#fff" text-anchor="middle" font-family="sans-serif" font-size="14">Sortie de combustion · station 4</text>
+    </g>
   </g>
 
-  <g id="turbine" class="engine-stage" inkscape:groupmode="layer" inkscape:label="4 · Turbine">
-    <title>Turbine</title>
-    <rect class="stage-focus" x="552" y="83" width="111" height="234" rx="12" fill="#2e78dc" fill-opacity=".07" stroke="#2e78dc" stroke-dasharray="5 4" opacity="0"/>
+  <g id="turbine" class="engine-stage" inkscape:groupmode="layer" inkscape:label="5 · Turbine">
+    <title>Sortie de la turbine · station 5</title>
     <rect x="553" y="88" width="109" height="224" fill="transparent"/>
-    <g id="engine-turbine-top" stroke="#425b74" stroke-width="1.7" stroke-linejoin="round">
-      <path d="m553 122 51 2 58 3-4 19-53-1-57-2z" fill="url(#engine-metal)"/>
-      <path d="m558 129 95 4" fill="none" stroke="#f1f6fa"/>
-      <use xlink:href="#engine-turbine-pair" transform="translate(557 141) scale(.91 .64)"/>
-      <use xlink:href="#engine-turbine-pair" transform="translate(596 142) scale(.96 .61)"/>
-      <use xlink:href="#engine-turbine-pair" transform="translate(635 145) scale(.67 .55)"/>
+    <g class="stage-geometry">
+      <g id="engine-turbine-top" stroke="#425b74" stroke-width="1.7" stroke-linejoin="round">
+        <path d="m553 122 51 2 58 3-4 19-53-1-57-2z" fill="url(#engine-metal)"/>
+        <path d="m558 129 95 4" fill="none" stroke="#f1f6fa"/>
+        <use xlink:href="#engine-turbine-pair" transform="translate(557 141) scale(.91 .64)"/>
+        <use xlink:href="#engine-turbine-pair" transform="translate(596 142) scale(.96 .61)"/>
+        <use xlink:href="#engine-turbine-pair" transform="translate(635 145) scale(.67 .55)"/>
+      </g>
+      <use xlink:href="#engine-turbine-top" transform="translate(0 400) scale(1 -1)"/>
     </g>
-    <use xlink:href="#engine-turbine-top" transform="translate(0 400) scale(1 -1)"/>
     <path d="M607 80v38" stroke="#8096ac" stroke-dasharray="3 3"/>
     <circle class="stage-badge" cx="607" cy="67" r="14" fill="#fff" stroke="#9eb1c3"/>
     <text class="stage-index" x="607" y="72" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#415a72">5</text>
+    <g class="stage-tooltip" visibility="hidden" pointer-events="none" aria-hidden="true">
+      <rect x="479" y="16" width="256" height="27" rx="6" fill="#142437"/>
+      <text x="607" y="34" fill="#fff" text-anchor="middle" font-family="sans-serif" font-size="14">Sortie de la turbine · station 5</text>
+    </g>
   </g>
 
-  <g id="tuyere" class="engine-stage" inkscape:groupmode="layer" inkscape:label="5 · Tuyère">
-    <title>Tuyère</title>
-    <rect class="stage-focus" x="663" y="83" width="158" height="234" rx="12" fill="#2e78dc" fill-opacity=".07" stroke="#2e78dc" stroke-dasharray="5 4" opacity="0"/>
+  <g id="tuyere" class="engine-stage" inkscape:groupmode="layer" inkscape:label="6 · Tuyère">
+    <title>Sortie de la tuyère · station 8</title>
     <rect x="664" y="88" width="156" height="224" fill="transparent"/>
-    <g id="engine-nozzle-top" stroke="#425b74" stroke-width="1.7" stroke-linejoin="round">
-      <path d="m660 126 44-9 115 43v18L703 143l-45 3z" fill="url(#engine-metal)"/>
-      <path d="m669 131 35-7 108 40" fill="none" stroke="#fff" opacity=".8"/>
-      <path d="m704 124 2 14m25-4-2 10m27 0-3 8m28 2-3 6m29 4-2 6" fill="none" stroke="#748aa0"/>
-      <path d="m741 172 77 17-1 5-81-15z" fill="#687f93" stroke="#475c70"/>
+    <g class="stage-geometry">
+      <g id="engine-nozzle-top" stroke="#425b74" stroke-width="1.7" stroke-linejoin="round">
+        <path d="m660 126 44-9 115 43v18L703 143l-45 3z" fill="url(#engine-metal)"/>
+        <path d="m669 131 35-7 108 40" fill="none" stroke="#fff" opacity=".8"/>
+        <path d="m704 124 2 14m25-4-2 10m27 0-3 8m28 2-3 6m29 4-2 6" fill="none" stroke="#748aa0"/>
+        <path d="m741 172 77 17-1 5-81-15z" fill="#687f93" stroke="#475c70"/>
+      </g>
+      <use xlink:href="#engine-nozzle-top" transform="translate(0 400) scale(1 -1)"/>
     </g>
-    <use xlink:href="#engine-nozzle-top" transform="translate(0 400) scale(1 -1)"/>
     <path d="M739 80v50" stroke="#8096ac" stroke-dasharray="3 3"/>
     <circle class="stage-badge" cx="739" cy="67" r="14" fill="#fff" stroke="#9eb1c3"/>
     <text class="stage-index" x="739" y="72" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#415a72">6</text>
+    <g class="stage-tooltip" visibility="hidden" pointer-events="none" aria-hidden="true">
+      <rect x="615" y="16" width="248" height="27" rx="6" fill="#142437"/>
+      <text x="739" y="34" fill="#fff" text-anchor="middle" font-family="sans-serif" font-size="14">Sortie de la tuyère · station 8</text>
+    </g>
+  </g>
+
+  <g id="turbofan-labels" inkscape:groupmode="layer" inkscape:label="Sorties des deux flux" pointer-events="none"
+    font-family="sans-serif" font-weight="600" font-size="13">
+    <path d="M487 315l22 27h57" fill="none" stroke="#3b769e" stroke-width="1"/>
+    <circle cx="487" cy="315" r="2.4" fill="#3974a6"/>
+    <text x="509" y="358" fill="#285e8e">Sortie du flux secondaire</text>
+    <path d="M821 221v121h-28" fill="none" stroke="#a96243" stroke-width="1"/>
+    <circle cx="821" cy="221" r="2.4" fill="#b46136"/>
+    <text x="907" y="358" text-anchor="end" fill="#934623">Sortie du flux primaire</text>
   </g>
 
   <g id="airflow" inkscape:groupmode="layer" inkscape:label="Flux d’air" fill="none" stroke-linecap="round" pointer-events="none">
