@@ -224,7 +224,7 @@ function App() {
       <main className="page-width" id="haut">
         <div className="page-heading">
           <div>
-            <small>Cours 04 · Propulsion aéronautique</small>
+            <small>Cours 03 · Propulsion aéronautique</small>
             <h1>Engine<em>Sim</em></h1>
             <p>Comment fonctionnent les moteurs à réaction ? Découvre quatre architectures, puis expérimente avec le <a href="#simulateur">simulateur</a>.</p>
           </div>
