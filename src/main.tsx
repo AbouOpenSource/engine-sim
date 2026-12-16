@@ -13,6 +13,7 @@ import { PerformancePanel, StationProfile } from './performance'
 import { analyzeEngine, engineNames, engineTypes, type EngineDesign, type EngineType, type FlightConditions, type Performance } from './engine'
 import { defaultProfile, limitDesign, limitFlight, type DesignFile, type InputLimits } from './design-file'
 import { FilesPanel, LimitsPanel, SizePanel } from './project-panels'
+import { RotorMosaic } from './RotorMosaic'
 import './styles.css'
 
 const panels = [
@@ -95,15 +96,7 @@ const diagrams: Record<EngineType, { source: string; url: string; filename: stri
 
 const defaultProfiles = Object.fromEntries(engineTypes.map(type => [type, defaultProfile(type)])) as Record<EngineType, DesignFile>
 
-function RotorMark() {
-  return (
-    <svg viewBox="0 0 32 32" width="32" height="32" fill="none" aria-hidden="true">
-      <circle cx="16" cy="16" r="12.5" stroke="currentColor" strokeWidth="1.4" />
-      <circle cx="16" cy="16" r="2.3" fill="currentColor" />
-      <path d="M16 12.5 14 6.5c5 0 7 2.8 4.6 6.2M19.3 17.3l6.2 1c-2.6 4.3-6 4.6-7.8.8M13.4 18.3l-4 4.9c-2.5-4.4-1.2-7.5 3-7.4" fill="currentColor" />
-    </svg>
-  )
-}
+const portfolioUrl = import.meta.env.DEV ? 'http://127.0.0.1:4174/' : 'https://abouopensource.github.io/'
 
 function App() {
   const [selected, setSelected] = useState<StageId>('compresseur')
@@ -200,23 +193,35 @@ function App() {
     <>
       <header className="app-header">
         <div className="page-width header-content">
-          <div className="brand"><RotorMark /> EngineSim</div>
+          <a className="brand" href={portfolioUrl}>
+            <b>AS</b><span>Abou Sanou<br />Courses &amp; Projects</span>
+          </a>
+          <nav aria-label="Navigation">
+            <a href={portfolioUrl + '#courses'}>Cours</a>
+            <a href={portfolioUrl + '#projects'}>Projets</a>
+            <a href="#simulateur">Simulateur</a>
+            <a href="#station-title">Courbes</a>
+          </nav>
           <a className="download" href={diagram.url} download={diagram.filename}>
             <svg viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
               <path d="M10 2.75v9m-3.5-3.5 3.5 3.5 3.5-3.5M3.5 12v4a.5.5 0 0 0 .5.5h12a.5.5 0 0 0 .5-.5v-4" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
-            Télécharger le SVG
+            Exporter SVG
           </a>
         </div>
       </header>
 
-      <main className="page-width">
+      <main className="page-width" id="haut">
         <div className="page-heading">
-          <h1>{engineType === 'turbojet' ? 'Simulateur de turboréacteur' : engineNames[engineType]}</h1>
-          <p>{testing ? 'Modifie les conditions de vol pour tester la conception.' : 'Clique sur une pièce du schéma pour ouvrir ses réglages.'}</p>
+          <div>
+            <small>Projet interactif · {engineNames[engineType]}</small>
+            <h1>Engine<em>Sim</em></h1>
+            <p>{testing ? 'Modifie les conditions de vol pour tester la conception.' : 'Clique sur une pièce du schéma pour ouvrir ses réglages.'}</p>
+          </div>
+          <RotorMosaic words={stages.map(item => item.name).join(' / ')} />
         </div>
 
-        <div className="simulation-toolbar">
+        <div className="simulation-toolbar" id="simulateur">
           <div className="segmented-control" role="group" aria-label="Mode de simulation">
             <button type="button" aria-pressed={!testing} onClick={() => selectMode('design')}>Conception</button>
             <button type="button" aria-pressed={testing} onClick={() => selectMode('test')}>Essai en soufflerie</button>
@@ -370,8 +375,11 @@ function App() {
 
       <footer className="app-footer">
         <div className="page-width app-footer-content">
-          <p>Projet web indépendant inspiré de <a href="https://www.grc.nasa.gov/www/k-12/airplane/engsimu.html" target="_blank" rel="noreferrer">EngineSim</a>, le simulateur pédagogique du NASA Glenn Research Center.</p>
-          <p>Ce projet n’est ni affilié à la NASA ni approuvé par elle.</p>
+          <div>
+            <p>Projet web indépendant inspiré de <a href="https://www.grc.nasa.gov/www/k-12/airplane/engsimu.html" target="_blank" rel="noreferrer">EngineSim</a>, le simulateur pédagogique du NASA Glenn Research Center.</p>
+            <p>Ce projet n’est ni affilié à la NASA ni approuvé par elle.</p>
+          </div>
+          <a href="#haut">Haut de page ↑</a>
         </div>
       </footer>
     </>
