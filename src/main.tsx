@@ -367,6 +367,13 @@ function App() {
             }} />
         </div>
       </main>
+
+      <footer className="app-footer">
+        <div className="page-width app-footer-content">
+          <p>Projet web indépendant inspiré de <a href="https://www.grc.nasa.gov/www/k-12/airplane/engsimu.html" target="_blank" rel="noreferrer">EngineSim</a>, le simulateur pédagogique du NASA Glenn Research Center.</p>
+          <p>Ce projet n’est ni affilié à la NASA ni approuvé par elle.</p>
+        </div>
+      </footer>
     </>
   )
 }

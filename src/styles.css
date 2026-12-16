@@ -816,3 +816,24 @@ button[aria-pressed="true"] .stage-number, .details .stage-number {
 @media print {
   .engine-stage .stage-geometry { filter: none; }
 }
+
+
+.app-footer {
+  margin-top: 28px;
+  border-top: 1px solid var(--border);
+  background: #fff;
+}
+
+.app-footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  padding-block: 12px;
+  color: var(--muted);
+  font-size: .76rem;
+}
+
+.app-footer-content p { margin: 0; }
+.app-footer-content a { color: #245a91; font-weight: 650; }
